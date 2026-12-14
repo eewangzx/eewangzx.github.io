@@ -1,5 +1,6 @@
 ---
-layout: archive
+layout: profile
+section: cv
 title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
@@ -43,9 +44,9 @@ B.Sc. in Information and Computing Science, Sept. 2014 – June 2018.
 
 ## Talks
 
-<ul>{% for post in site.talks reversed %}
-  {% include archive-single-talk-cv.html %}
-{% endfor %}</ul>
+{% for post in site.talks reversed %}
+- [{{ post.title }}]({{ post.url }}.html), {{ post.venue }}, {{ post.date | date: "%B %Y" }}.
+{% endfor %}
 
 ## Academic service
 
@@ -55,4 +56,4 @@ B.Sc. in Information and Computing Science, Sept. 2014 – June 2018.
 - Reviewer for IEEE Communications Magazine, TMC, TWC, TCOM, JSAC, ICC, and GLOBECOM.
 - Academic assistant, School of Information Science and Technology, ShanghaiTech University, 2018–2020. I helped organize more than 60 seminars.
 
-[View publications](/publications/)
+[View publications](/publications/) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/) · [Email](mailto:{{ site.author.email }})

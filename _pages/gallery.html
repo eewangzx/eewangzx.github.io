@@ -1,15 +1,29 @@
 ---
-layout: archive
-title: "Gallery"
+layout: profile
+title: Gallery
+section: gallery
 permalink: /gallery/
-author_profile: true
 ---
-
-{% include base_path %}
-
-
-{% assign sorted_posts = site.gallery | sort: "date" | reverse %}
-{% for post in sorted_posts %}
-  {% include archive-single.html %}
+<div class="photos">
+{% for photo in site.data.photos %}
+  {% assign path = '/images/events/' | append: photo.key %}
+  <a id="{{ photo.key }}" href="{{ path }}-1920.webp">
+    <figure>
+      <picture>
+        {% if forloop.index > 2 %}<template>{% endif %}
+        <img width="480" height="320" decoding="async" alt="{{ photo.title | escape }}"
+          src="{{ path }}-480.webp" srcset="{{ path }}-480.webp 480w, {{ path }}-960.webp 960w"
+          sizes="(max-width: 760px) 90vw, (max-width: 1250px) 44vw, 550px">
+        {% if forloop.index > 2 %}</template>
+        <noscript><img loading="lazy" src="{{ path }}-480.webp" alt="{{ photo.title | escape }}"></noscript>{% endif %}
+      </picture>
+      <figcaption><strong>{{ photo.title }}</strong>{{ photo.caption }}</figcaption>
+    </figure>
+  </a>
 {% endfor %}
-
+</div>
+<dialog aria-label="Photo viewer">
+  <button aria-label="Close photo" id="close">×</button>
+  <img alt="">
+  <div><button aria-label="Previous photo" id="prev">←</button><span aria-live="polite"></span><button aria-label="Next photo" id="next">→</button></div>
+</dialog>

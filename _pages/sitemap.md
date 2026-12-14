@@ -1,5 +1,6 @@
 ---
-layout: single
+layout: profile
+section: map
 title: "Sitemap"
 permalink: /sitemap/
 ---

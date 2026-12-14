@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="/images/signal.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml">
+  <script>
+    document.documentElement.classList.add('js');
+    try { document.documentElement.dataset.theme = localStorage.theme || 'light' } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/css/profile.css">
+  <script defer src="/assets/js/profile.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="/"><img src="/images/signal.svg" width="49" height="27" alt="">Zixin Wang</a>
+  <nav id="nav" aria-label="Main">
+    <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Overview</a>
+    {% for item in site.data.navigation.main %}
+    <a href="{{ item.url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  <button id="mode" aria-label="Dark mode" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3 9.2 9.2 0 1 0 21 14Z"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+  </button>
+  <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+</div></header>
+<main id="main" class="wrap {{ page.section }}">
+{% unless page.url == '/' %}
+<div class="heading"><h1>{{ page.title }}</h1>
+{% if page.section == 'cv' %}<button id="print">Print / Save PDF ↗</button>{% endif %}
+{% if page.section == 'papers' %}<a href="{{ site.author.googlescholar }}">Google Scholar ↗</a>{% endif %}
+</div>
+{% endunless %}
+{{ content }}
+</main>
+<footer class="wrap"><strong>Zixin Wang</strong><span>Electronic and Computer Engineering · HKUST</span>
+<a href="/sitemap/">Sitemap</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
