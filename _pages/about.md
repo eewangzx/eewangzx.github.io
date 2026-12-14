@@ -30,13 +30,12 @@ redirect_from:
 
 <div class="heading"><h2 id="selected-papers-by-area">Selected publications</h2><a href="/publications/">All publications ↗</a></div>
 
-- [Edge Large AI Models: Collaborative Deployment and IoT Applications](https://arxiv.org/abs/2505.03139) · *IEEE Internet of Things Magazine*, 2025
-- [Edge Large AI Models: Revolutionizing 6G Networks](https://arxiv.org/abs/2505.00321) · *IEEE Communications Magazine*, 2025
-- [Federated Fine-Tuning for Pre-Trained Foundation Models Over Wireless Networks](https://ieeexplore.ieee.org/abstract/document/10855336) · *IEEE Transactions on Wireless Communications*, 2025
-- [Federated Low-Rank Adaptation with Differential Privacy over Wireless Networks](https://arxiv.org/abs/2411.07806) · *IEEE MeditCom*, 2025
-- [Over-the-Air Federated Graph Learning](https://ieeexplore.ieee.org/abstract/document/10709891) · *IEEE Transactions on Wireless Communications*, 2024
-- [Learning to Beamform for Integrated Sensing and Communication: A Graph Neural Network with Implicit Projection Approach](https://ieeexplore.ieee.org/document/10932672) · *IEEE Transactions on Wireless Communications*, 2025
-- Graph Attention-Based MADRL for Access Control and Resource Allocation in Wireless Networked Control Systems · *IEEE Transactions on Wireless Communications*, 2024
-
+- [Rethinking Channel Estimation for Fluid Antenna Systems: A Physics-Informed Operator Learning](https://ieeexplore.ieee.org/document/11775035) · *IEEE Journal on Selected Areas in Communications*, 2026 · [arXiv](https://arxiv.org/abs/2610.36787)
+- [Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework](https://ieeexplore.ieee.org/document/11721211) · *IEEE Transactions on Wireless Communications*, 2026
+- [GSBF: Gaussian Splatting for Environment-Aware Beamforming](/publications/#gsbf) · *IEEE GLOBECOM*, 2026 · **Best Paper Award** · [arXiv](https://arxiv.org/abs/2608.05896)
+- [SkillLoom: Network-Aware Compilation of Cross-Owner Skill DAGs for LLM Agents](/publications/#skillloom) · *IEEE INFOCOM 2027* · **Accepted** · Corresponding author
+- [Edge Large AI Models: Revolutionizing 6G Networks](https://ieeexplore.ieee.org/document/11180854) · *IEEE Communications Magazine*, 2025 · [arXiv](https://arxiv.org/abs/2505.00321)
+- [Federated Fine-Tuning for Pre-Trained Foundation Models Over Wireless Networks](https://ieeexplore.ieee.org/document/10855336) · *IEEE Transactions on Wireless Communications*, 2025 · [arXiv](https://arxiv.org/abs/2407.02924)
+- [Graph Attention-based MADRL for Access Control and Resource Allocation in Wireless Networked Control Systems](https://ieeexplore.ieee.org/document/10632058) · *IEEE Transactions on Wireless Communications*, 2024
 
 > 我见青山多妩媚，料青山见我应如是。—— 辛弃疾
