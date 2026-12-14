@@ -7,6 +7,6 @@ permalink: /publication/paper15
 date: 2024-10-08
 venue: 'IEEE Trans. Wireless Commun.'
 # slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
-paperurl: 'https://ieeexplore.ieee.org/abstract/document/10709891'
+paperurl: 'https://ieeexplore.ieee.org/document/10709891'
 citation: 'Zixin Wang, Y. Zhou, Y. Shi. &quot;Over-the-Air Federated Graph Learning&quot; <i>IEEE Trans. Wireless Commun</i>. early access, Oct. 2024.'
 ---

@@ -7,6 +7,6 @@ permalink: /publication/paper4
 date: 2021-12-14
 venue: 'IEEE Trans. Commun.'
 # slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
-paperurl: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9650909'
+paperurl: 'https://ieeexplore.ieee.org/document/9650909'
 citation: 'Z. Wang, J. Zong, Y. Zhou, Y. Shi, and V. W.S. Wong. &quot;Decentralized Multi-Agent Power Control in Wireless Networks with Frequency Reuse&quot; <i>IEEE Trans. Commun</i>. vol. 70, no. 3, pp. 1666-1681, Mar. 2022.'
 ---
