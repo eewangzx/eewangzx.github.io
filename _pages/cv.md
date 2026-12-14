@@ -7,69 +7,52 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Academic appointments
+
+### The Hong Kong University of Science and Technology
+
+Department of Electronic and Computer Engineering
+
+- **Research Assistant Professor**, Aug. 2025 – present
+- **Postdoctoral Fellow**, Mar. 2024 – Aug. 2025, with Prof. [Khaled B. Letaief](https://facultyprofiles.hkust.edu.hk/profiles.php?profile=khaled-ben-letaief-eekhaled)
 
 ## Education
 
-### University of Chinese Academy of Sciences (ShanghaiTech University)
+### University of Chinese Academy of Sciences
 
-- Ph.D. in Information and Communication (Sept., 2018 -- Jan., 2024)
+Ph.D. in Information and Communication, Sept. 2018 – Jan. 2024. I conducted my doctoral research at ShanghaiTech University and the Shanghai Institute of Microsystem and Information Technology, Chinese Academy of Sciences, under the supervision of Prof. [Yong Zhou](https://faculty.sist.shanghaitech.edu.cn/faculty/zhouyong/) and Prof. [Yuanming Shi](https://sist.shanghaitech.edu.cn/shiym_en/main.htm).
 
-- Supervisor: Prof. [Yong Zhou](https://faculty.sist.shanghaitech.edu.cn/faculty/zhouyong/index.html)
-  
+### University of Oulu
+
+Visiting Doctoral Researcher, Centre for Wireless Communications, Nov. 2022 – Oct. 2023, with Prof. [Mehdi Bennis](https://sites.google.com/view/dr-mehdi-bennis/home).
+
 ### Wuhan University of Technology
 
-- B.Sc. in Mathematics, Information and Computer Science  (Sept., 2014 -- Jun., 2018)
+B.Sc. in Information and Computing Science, Sept. 2014 – June 2018.
 
----
+## Honors and awards
 
-## Work Experience
-
-### The Hong Kong University of Science and Technology, Dept. ECE, Hong Kong
-
-- Research Assistant Professor (Aug., 2025 -- Present)
-
-- Supervisor: Prof. [Khaled B. Letaief](https://facultyprofiles.hkust.edu.hk/profiles.php?profile=khaled-ben-letaief-eekhaled)
-
-### The Hong Kong University of Science and Technology, Dept. ECE, Hong Kong
-
-- Post-doctoral Fellow (Mar., 2024 -- Aug., 2025)
-
-- Supervisor: Prof. [Khaled B. Letaief](https://facultyprofiles.hkust.edu.hk/profiles.php?profile=khaled-ben-letaief-eekhaled)
-
-### Oulu University, Centre of Wireless Communication, Finland
-
-- Visiting Doctoral Researcher (Nov., 2022 -- Oct., 2023)
-
-- Supervisor: Prof. [Mehdi Bennis](https://sites.google.com/view/dr-mehdi-bennis/home)
-
----
+- **IEEE GLOBECOM 2026 Best Paper Award** for [GSBF: Gaussian Splatting for Environment-Aware Beamforming](/publications/#gsbf), Macau, Dec. 2026.
+- China Scholarship Council Scholarship, 2022.
 
 ## Teaching
 
-- ELEC 5360, Principles of Digital Communications, 2025, Fall, HKUST.
-
-<!-- ## Publications
-
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
----; -->
+- **Instructor**, ELEC 5360, Principles of Digital Communications, HKUST, Fall 2025 and Fall 2026.
+- **Teaching Assistant**, Convex Optimization, ShanghaiTech University, 2020.
+- **Teaching Assistant**, Signal Detection and Estimation, ShanghaiTech University, 2019.
 
 ## Talks
 
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
---- 
+<ul>{% for post in site.talks reversed %}
+  {% include archive-single-talk-cv.html %}
+{% endfor %}</ul>
 
-## Service and leadership
+## Academic service
 
-- Committee Member of IEEE Hong Kong 6G Wireless Summit, 2025.
-- TPC of Section Semantic Communication, IEEE CloudCom 2025.
-- Reviewer of ICM, TMC, TWC, TCOM, JSAC, ICC, GLOBECOM, etc.
-- Assisting in hosting regular seminars of SIST, ShanghaiTech University (more than 60 times).
-- TA at ShanghaiTech University
-  - Signal Detection and Estimation, 2019.
-  - Convex Optimization, 2020.
+- Editor, *IEEE Transactions on Wireless Communications*, 2026 – present.
+- Organizing committee member, IEEE Hong Kong 6G Wireless Summit, 2025 and 2026.
+- Technical program committee member, IEEE CloudCom and IEEE WCNC, 2025–2026.
+- Reviewer for IEEE Communications Magazine, TMC, TWC, TCOM, JSAC, ICC, and GLOBECOM.
+- Academic assistant, School of Information Science and Technology, ShanghaiTech University, 2018–2020. I helped organize more than 60 seminars.
+
+[View publications](/publications/)
