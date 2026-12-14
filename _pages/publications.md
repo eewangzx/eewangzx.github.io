@@ -20,7 +20,7 @@ author_profile: true
 
 1. **[Rethinking Channel Estimation for Fluid Antenna Systems: A Physics-Informed Operator Learning](https://ieeexplore.ieee.org/document/11775035)**<br>
    **Z. Wang**, L. Zheng, Y. Shi, K. Huang, and K. B. Letaief<br>
-   *IEEE Journal on Selected Areas in Communications*, vol. 44, pp. 6632–6646, 2026. · [arXiv](https://arxiv.org/abs/2610.36787)
+   *IEEE Journal on Selected Areas in Communications*, vol. 44, pp. 6632–6646, 2026.
 2. **[Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework](https://ieeexplore.ieee.org/document/11721211)**<br>
    **Z. Wang**, Y. Shi, and K. B. Letaief<br>
    *IEEE Transactions on Wireless Communications*, vol. 25, pp. 24724–24739, 2026.
@@ -29,13 +29,13 @@ author_profile: true
    *npj Wireless Technology*, vol. 2, article 25, June 2026.
 4. **[Mutual Information-Empowered Task-Oriented Communication: Principles, Applications and Challenges](https://ieeexplore.ieee.org/document/11368747)**<br>
    H. Li, S. Xie, J. Shao, **Z. Wang**, H. He, S. Song, J. Zhang, and K. B. Letaief<br>
-   *IEEE Communications Magazine*, vol. 64, no. 4, pp. 164–171, Apr. 2026. · [arXiv](https://arxiv.org/abs/2503.20195)
+   *IEEE Communications Magazine*, vol. 64, no. 4, pp. 164–171, Apr. 2026.
 5. **[Edge Large AI Models: Collaborative Deployment and IoT Applications](https://ieeexplore.ieee.org/document/11037631)**<br>
    **Z. Wang**, Y. Shi, and K. B. Letaief<br>
-   *IEEE Internet of Things Magazine*, vol. 8, no. 6, pp. 42–49, Nov. 2025. · [arXiv](https://arxiv.org/abs/2505.03139)
+   *IEEE Internet of Things Magazine*, vol. 8, no. 6, pp. 42–49, Nov. 2025.
 6. **[Edge Large AI Models: Revolutionizing 6G Networks](https://ieeexplore.ieee.org/document/11180854)**<br>
    **Z. Wang**, Y. Shi, Y. Zhou, J. Zhu, and K. B. Letaief<br>
-   *IEEE Communications Magazine*, vol. 63, no. 10, pp. 36–42, Oct. 2025. · [arXiv](https://arxiv.org/abs/2505.00321)
+   *IEEE Communications Magazine*, vol. 63, no. 10, pp. 36–42, Oct. 2025.
 7. **[Joint Rank Optimization and Bandwidth Allocation for Heterogeneous Federated LoRA Fine-Tuning](https://ieeexplore.ieee.org/document/11207129)**<br>
    Y. Zou, **Z. Wang**, Y. Shi, and Y. Zhou<br>
    *IEEE Transactions on Vehicular Technology*, vol. 75, no. 4, pp. 7025–7029, Apr. 2026.
@@ -44,7 +44,7 @@ author_profile: true
    *IEEE Transactions on Wireless Communications*, vol. 24, no. 7, pp. 5931–5945, July 2025.
 9. **[Federated Fine-Tuning for Pre-Trained Foundation Models Over Wireless Networks](https://ieeexplore.ieee.org/document/10855336)**<br>
    **Z. Wang**, Y. Zhou, Y. Shi, and K. B. Letaief<br>
-   *IEEE Transactions on Wireless Communications*, vol. 24, no. 4, pp. 3450–3464, Apr. 2025. · [arXiv](https://arxiv.org/abs/2407.02924)
+   *IEEE Transactions on Wireless Communications*, vol. 24, no. 4, pp. 3450–3464, Apr. 2025.
 10. **[Microservice Migration in Hybrid Satellite-Terrestrial Networks for Autonomous Vehicles](https://ieeexplore.ieee.org/document/10964099)**<br>
    X. Long, Y. Jiang, **Z. Wang**, X. Liu, Y. Shi, and Y. Zhou<br>
    *Journal of Communications and Information Networks*, vol. 10, no. 1, pp. 1–14, Mar. 2025.
@@ -62,13 +62,13 @@ author_profile: true
    *IEEE Trans. Wireless Commun.*, vol. 22, no. 9, pp. 6092–6106, Sep. 2023.
 15. **[Knowledge-Guided Learning for Transceiver Design in Over-the-Air Federated Learning](https://ieeexplore.ieee.org/document/9843892)**<br>
    Y. Zou, **Z. Wang**, X. Chen, H. Zhou and Y. Zhou<br>
-   *IEEE Trans. Wireless Commun.*, vol. 22, no. 1, pp. 270-285, Jan. 2023. · [arXiv](https://arxiv.org/abs/2203.14753)
+   *IEEE Trans. Wireless Commun.*, vol. 22, no. 1, pp. 270-285, Jan. 2023.
 16. **[Trustworthy Federated Learning via Blockchain](https://ieeexplore.ieee.org/document/9866512)**<br>
    Z. Yang, Y. Shi, Y. Zhou, **Z. Wang**, and K. Yang<br>
-   *IEEE Int. Things J.*, vol. 10, no. 1, pp. 92-109, Jan. 2023. · [arXiv](https://arxiv.org/abs/2209.04418)
+   *IEEE Int. Things J.*, vol. 10, no. 1, pp. 92-109, Jan. 2023.
 17. **[Machine Learning for Large-Scale Optimization in 6G Wireless Networks](https://ieeexplore.ieee.org/document/10198239)**<br>
    Y. Shi, L. Lian, Y. Shi, **Z. Wang**, Y. Zhou, L. Fu, L. Bai, J. Zhang, W. Zhang<br>
-   *IEEE Commun. Sur. Tuts.*, vol. 25, no. 4, pp. 2088-2132, Fourth Quarter, 2023. · [arXiv](https://arxiv.org/abs/2301.03377)
+   *IEEE Commun. Sur. Tuts.*, vol. 25, no. 4, pp. 2088-2132, Fourth Quarter, 2023.
 18. **[GAN and Multi-Agent DRL based Decentralized Traffic Light Signal Control](https://ieeexplore.ieee.org/document/9647926)**<br>
    **Z. Wang**, H. Zhu, M. He, Y. Zhou, X. Luo, and N. Zhang<br>
    *IEEE Trans. Veh. Technol.*, vol. 71, no. 2, pp. 1333-1348, Feb. 2022.
@@ -90,24 +90,24 @@ author_profile: true
 3. <span id="orbitmind"></span>**OrbitMind: Battery-Aging-Aware Task Scheduling for Low-Latency In-Orbit Earth Observation Analytics**<br>
    L. Zeng, J. Sun, **Z. Wang**, W. Guo, S. Song, J. Zhang, and K. B. Letaief<br>
    *IEEE INFOCOM 2027*, Honolulu, HI, USA, May 24–27. **Accepted** · CCF-A · Corresponding author.
-4. <span id="gsbf"></span>**GSBF: Gaussian Splatting for Environment-Aware Beamforming**<br>
+4. <span id="gsbf"></span>**[GSBF: Gaussian Splatting for Environment-Aware Beamforming](https://arxiv.org/abs/2608.05896)**<br>
    Y. Bian, W. Guo, **Z. Wang**, S. Song, J. Zhang, and K. B. Letaief<br>
-   *IEEE GLOBECOM*, Macau, Dec. 2026. **Best Paper Award**. · [arXiv](https://arxiv.org/abs/2608.05896)
+   *IEEE GLOBECOM*, Macau, Dec. 2026. **Best Paper Award**.
 5. **[Modular Foundation Model Inference at the Edge: Network-Aware Microservice Optimization](https://ieeexplore.ieee.org/document/11587692)**<br>
    J. Zhu, **Z. Wang**, S. Song, J. Zhang, and K. B. Letaief<br>
-   *IEEE ICC*, Glasgow, UK, 2026. · [arXiv](https://arxiv.org/abs/2601.19563)
+   *IEEE ICC*, Glasgow, UK, 2026.
 6. **[Service Function Chain Routing in LEO Networks Using Shortest-Path Delay Statistical Stability](https://ieeexplore.ieee.org/document/11555731)**<br>
    L. Zeng, **Z. Wang**, Y. Shi, and K. B. Letaief<br>
-   *IEEE WCNC*, Kuala Lumpur, Malaysia, 2026. · [arXiv](https://arxiv.org/abs/2603.04361)
+   *IEEE WCNC*, Kuala Lumpur, Malaysia, 2026.
 7. **[Unseen Cost of Space Computing: Quantifying LEO Battery Aging via Physics-Driven Modeling](https://ieeexplore.ieee.org/document/11587009)**<br>
    L. Zeng, J. Zhu, **Z. Wang**, Y. Shi, and K. B. Letaief<br>
-   *IEEE ICC*, Glasgow, UK, 2026. · [arXiv](https://arxiv.org/abs/2603.04372)
+   *IEEE ICC*, Glasgow, UK, 2026.
 8. **[Latency-Minimal Decentralized LAM Training with Looped Transformers in Heterogeneous LEO Satellite Constellations](https://ieeexplore.ieee.org/document/11432516)**<br>
    H. Xian, **Z. Wang**, H. Yuan, T. Wang, and Y. Shi<br>
    IEEE GLOBECOM, Taipei, Dec. 2025.
 9. **[Federated Low-Rank Adaptation with Differential Privacy for Wireless Networks](https://ieeexplore.ieee.org/document/11104420)**<br>
    T. Kang, **Z. Wang**, H. He, J. Zhang, S. H. Song, and Khaled B. Letaief<br>
-   IEEE MeditCom, Nice, France, Jul., 2025. · [arXiv](https://arxiv.org/abs/2411.07806)
+   IEEE MeditCom, Nice, France, Jul., 2025.
 10. **[SAI: Latency-aware Satellite Edge LAM Inference with Looped Transformer](https://ieeexplore.ieee.org/document/11161072)**<br>
    H. Yuan, **Z. Wang**, Y. Jiang, X. Liu, Y. Shi, and T. Wang<br>
    IEEE ICC, Montreal, Canada, Jun., 2025.
