@@ -26,25 +26,28 @@ if ($('#more')) {
       lines.push(d)
     }
     for (let j=0;j<=v;j++) trace(u,x=>point(x,j/v))
-    for (let i=0;i<=u;i+=2) trace(v,y=>point(i/u,y))
+    if(svg.id==="surface") for (let i=0;i<=u;i+=2) trace(v,y=>point(i/u,y))
     svg.innerHTML = '<path stroke-width="0.55" d="'+lines.join('')+'"/>'
   }
-  mesh($('#wave'),144,38,(x,y)=>{
-    const z = x*4.6*Math.PI + 2.2*y
-    return [800*x,208 + 108*(y-.5) + 80*Math.sin(z-2.8)*Math.cos(y*3.7) + 36*Math.sin(z*1.45+y*3.4)]
-  })
-  mesh($('#surface'),64,32,(x,y)=>{
-    const peak=(a,b,k)=>Math.exp(-k*((x-a)**2+(y-b)**2))
-    const height=82*peak(.48,.43,40)+35*peak(.25,.73,43)+38*peak(.76,.68,34)+28*peak(.14,.25,60)
-    return [142+145*x-125*y,52+44*x+50*y-height]
-  })
-  const nodes = [[112,64],[112,96],[154,42],[154,80],[154,118],[196,64],[196,96]]
-  let edges=''
-  for(const [x,y] of nodes) for(const [a,b] of nodes) if(a-x===42) edges+='M'+x+' '+y+'L'+a+' '+b
-  $('#network').innerHTML='<path d="'+edges+'"/>'+nodes.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="6" fill="var(--paper)"/>').join('')
+  mesh($('#wave'),140,36,(x,y)=>[800*x,216+115*Math.sin(7*x+.9+y*.9)+y*(52*Math.cos(x*9)-30)])
+  const channel=(x,y)=>[
+    150+142*x-142*y,
+    55+46*(x+y)-48*Math.sin(7*x+.3)*Math.cos(5*y-.4)
+  ]
+  mesh($('#surface'),48,28,channel)
+  for(const [x,y] of [[.23,.08],[.6,.75],[.85,.23]]) {
+    const node=document.createElementNS('http://www.w3.org/2000/svg','circle')
+    const [cx,cy]=channel(x,y)
+    node.setAttribute('cx',cx)
+    node.setAttribute('cy',cy)
+    node.setAttribute('r',3)
+    node.setAttribute('class','nodes')
+    $('#surface').append(node)
+  }
 }
 if ($('.filters')) {
   const search = $('input[type=search]')
+  search.value=new URLSearchParams(location.search).get('q') || ''
   const tabs = [...document.querySelectorAll('[data-type]')]
   const groups = [...document.querySelectorAll('.papers h2')]
   function filter(type) {
@@ -64,7 +67,14 @@ if ($('.filters')) {
     }
     $('output').textContent=count ? count+' publication'+(count===1?'':'s') : 'No matches. Try a different title, author, or year.'
   }
-  search.oninput=()=>filter($('.filters [aria-pressed=true]').dataset.type)
+  search.oninput=()=>{
+    const url=new URL(location.href)
+    if(search.value) url.searchParams.set('q',search.value)
+    else url.searchParams.delete('q')
+    url.hash=''
+    history.replaceState(null,'',url)
+    filter($('.filters [aria-pressed=true]').dataset.type)
+  }
   tabs.forEach(tab=>tab.onclick=()=>filter(tab.dataset.type))
   filter('all')
 }

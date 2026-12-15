@@ -2,6 +2,7 @@
 layout: profile
 section: papers
 title: "Publications"
+description: "Journal and conference papers by Zixin Wang (王子鑫) at HKUST on edge AI, wireless communications, and satellite networks."
 permalink: /publications/
 author_profile: true
 ---

@@ -2,6 +2,7 @@
 layout: profile
 section: cv
 title: "Curriculum Vitae"
+description: "Academic appointments, education, awards, teaching and service of Zixin Wang (王子鑫), Research Assistant Professor at HKUST."
 permalink: /cv/
 author_profile: true
 redirect_from:

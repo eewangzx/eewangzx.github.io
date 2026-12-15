@@ -2,6 +2,7 @@
 layout: profile
 section: map
 title: "Sitemap"
+description: "Explore the research, publications, CV and gallery of Zixin Wang at HKUST."
 permalink: /sitemap/
 ---
 

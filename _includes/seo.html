@@ -1,12 +1,17 @@
 {% include base_path %}
 
 <!-- begin SEO -->
+{% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
 {% if site.url %}
   {% assign seo_url = site.url | append: site.baseurl %}
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% if page.section == 'home' %}
+  {% assign seo_title = page.title %}
+{% elsif page.layout == 'profile' %}
+  {% assign seo_title = page.title | append: ' – Zixin Wang (王子鑫), HKUST' %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
@@ -48,7 +53,8 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if page.description or page.excerpt %}
+  <meta name="description" content="{{ seo_description }}">
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
@@ -112,7 +118,35 @@
   </script>
 {% endif %}
 
-{% if site.social %}
+{% if page.section == 'home' %}
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="{{ seo_url }}/images/zixin.webp">
+  <meta property="og:image:alt" content="Zixin Wang">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ canonical_url | jsonify }},
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "{{ seo_url }}/#zixin-wang",
+      "name": "Zixin Wang",
+      "alternateName": "王子鑫",
+      "url": {{ canonical_url | jsonify }},
+      "image": "{{ seo_url }}/images/zixin.webp",
+      "jobTitle": "Research Assistant Professor",
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "The Hong Kong University of Science and Technology",
+        "alternateName": "HKUST",
+        "url": "https://hkust.edu.hk/"
+      },
+      "description": {{ page.description | jsonify }},
+      "sameAs": ["https://researchportal.hkust.edu.hk/en/persons/zixin-wang/", {{ site.author.googlescholar | jsonify }}, "https://github.com/eewangzx"]
+    }
+  }
+  </script>
+{% elsif site.social.links %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
